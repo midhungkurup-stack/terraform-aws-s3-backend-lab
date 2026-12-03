@@ -27,3 +27,14 @@ A modular Terraform infrastructure project that provisions an Amazon Linux 2023 
 2. `terraform plan` — Review execution plan
 3. `terraform apply -auto-approve` — Provision infrastructure and configure Nginx
 4. `terraform destroy -auto-approve` — Clean up resources
+
+## Deployment Verification & Screenshots
+
+### 1. Automated Nginx Web Server Output
+![Nginx Output](screenshots/nginx-output.png)
+
+### 2. S3 Remote State Storage
+![S3 Remote State](screenshots/s3-state.png)
+
+### 3. DynamoDB State Locking
+![DynamoDB Lock](screenshots/dynamodb-lock.png)
